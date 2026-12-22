@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LaSpuma</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+
+    <style>
+        .navbar-brand.laspuma {
+            font-size: 2rem;
+        }
+
+        .navbar .nav-link {
+            font-size: 1.3rem;
+        }
+
+        .navbar {
+            background: #e92727;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .navbar {
+            font-size: larger;
+        }
+
+        .carousel-item .ratio img {
+            object-fit: cover;
+        }
+
+        .card {
+            padding: 10px;
+        }
+
+        .cafea {
+            color: rgb(165, 81, 42);
+            font-size: xx-large;
+        }
+
+        .cocktail {
+            color: #e92727;
+            font-size: xx-large;
+        }
+
+        .bere {
+            color: rgb(237, 170, 26);
+            font-size: xx-large;
+        }
+
+        .fmeniu {
+            font-weight: 100;
+        }
+
+        .big {
+            padding-bottom: 20px;
+            font-size: 2cm;
+
+        }
+
+        .despre-card {
+            display: grid;
+            grid-area: 1 / 1;
+        }
+
+        .despre-card .card-img {
+            object-fit: cover;
+        }
+
+        .despre-card .card-body {
+            padding-bottom: 10px;
+            position: relative;
+        }
+
+        .review {
+            margin-top: 35px;
+        }
+
+         .testimonial-card {
+            background: linear-gradient(45deg, #e92727 0%, #f3841c 100%);
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .testimonial-content {
+            background-color: rgba(255, 237, 177, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.37);
+        }
+
+        .testimonial-image {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #fff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .quote-icon {
+            font-size: 2rem;
+            color: #000000;
+            opacity: 0.6;
+        }
+
+
+        .contact {
+            background: #e92727;
+            padding: 0;
+            margin-bottom: 20px;
+        }
+
+        html {
+            height: 100%;
+        }
+
+        body {
+            min-height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        footer {
+            margin-top: auto;
+        }
+
+           </style>
+
+
+</head>
+
+<body>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-md shadow">
+            <div class="container-fluid">
+                <a class="navbar-brand laspuma d-flex align-items-center gap-2" href="#">
+                    <img src="./beer-mug.png" alt="Logo" width="30">
+                    LaSpuma
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navmenu">
+                    <ul class="navbar-nav ms">
+                        <li class="nav-item">
+                            <a href="#meniu" class="nav-link">Meniu</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#despre" class="nav-link">Despre Noi</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#reviews" class="nav-link">Reviews</a>
+                        <li class="nav-item">
+                            <a href="#contact" class="nav-link">Contact</a>
+                        </li>
+
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+            </div>
+        </nav>
+    </header>
+
+    <div id="carouselExampleIndicators" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+                aria-label="Slide 5"></button>
+        </div>
+        <div class="carousel-inner shadow col-sm-12 col-md-6 col-lg-7 mx-auto">
+            <div class="carousel-item active">
+                <img src="./carousel/img1.jpg" class="d-block w-100"
+                    alt="Imagine cu barul nostru decorat, cu meniu si optiuni de bauturi">
+            </div>
+            <div class="carousel-item">
+                <img src="./carousel/img2.jpg" class="d-block w-100"
+                    alt="Imagine cu niște cocktailuri în procesul de preparare, câteva fiind finalizate">
+            </div>
+            <div class="carousel-item">
+                <img src="./carousel/img3.jpg" class="d-block w-100" alt="Imagine de apropriere cu robinet de bere">
+            </div>
+            <div class="carousel-item item">
+                <img src="./carousel/img4.jpg" class="d-block w-100" alt="Angajată care toarnă o halbă de bere">
+            </div>
+            <div class="carousel-item item">
+                <img src="./carousel/img5.jpg" class="d-block w-100" alt="Clienți fericiți care savurează câte o băutură">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <div id="meniu" class="container py-5">
+        <div class="text-center">
+            <h2 class="big">Meniu</h2>
+            <h3>Alegeți ceva pe gustul dumneavoastră!</h3>
+            <p>Ingredientele pentru cocktailuri, cât și boabele de cafea de specialitate sunt aduse de noi
+                și preparate zilnic pentru a oferi prospețime zilnică!</p>
+        </div>
+        <div class="row row-cols-1 row-cols-md-3 g-4 ">
+            <div class="col">
+                <div class="card h-100 shadow">
+                    <img src="./galerie/bere.jpg" class="card-img-top" alt="Imagine bere meniu">
+                    <div class="card-body">
+                        <h5 class="card-title text-center bere">Bere</h5>
+                        <ul class="list-group list-group-flush text-center fmeniu">
+                            <li class="list-group-item">Ursus Premium (5% alc./vol.) 0.4 l - 15 Lei</li>
+                            <li class="list-group-item">Azuga Nepasteurizată-Märzen (5,5% alc./vol.) 0.4 l - 21 Lei</li>
+                            <li class="list-group-item">Kozel Dark (3,8%alc./vol.) 0.5 l - 17 lei</li>
+                            <li class="list-group-item">Peroni Nastro Azzurro (4,6% alc./vol.) 0.4 l - 21 lei</li>
+                            <li class="list-group-item">Ursus nefiltrată de grâu (5,1% alc./vol., 12 IBU) 0.4 l - 20 lei
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow">
+                    <img src="./galerie/cocktail.jpg" class="card-img-top" alt="Imagine cocktail meniu">
+                    <div class="card-body">
+                        <h5 class="card-title text-center cocktail">Cocktail</h5>
+                        <ul class="list-group list-group-flush text-center fmeniu">
+                            <li class="list-group-item">Aperol Spritz (200 ml) - 27 Lei</li>
+                            <li class="list-group-item">Aperol Sour (200 ml) - 27 Lei</li>
+                            <li class="list-group-item">Bloody Mary (200 ml) - 27 Lei</li>
+                            <li class="list-group-item">Cuba Libre (200 ml) - 27 Lei</li>
+                            <li class="list-group-item">Cherry Bomb (200 ml) - 27 Lei</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card h-100 shadow">
+                    <img src="./galerie/cafea.jpg" class="card-img-top" alt="Imagine cafea meniu">
+                    <div class="card-body">
+                        <h5 class="card-title text-center cafea">Cafea</h5>
+                        <ul class="list-group list-group-flush text-center fmeniu">
+                            <li class="list-group-item">Espresso (60 ml) - 7 Lei</li>
+                            <li class="list-group-item">Espresso Dublu (120 ml) - 13 Lei</li>
+                            <li class="list-group-item">Americano (100 ml) - 8 Lei</li>
+                            <li class="list-group-item">Cappucino (180 ml) - 11 Lei</li>
+                            <li class="list-group-item">Flat White (200 ml) - 14 Lei</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="despre" class="container">
+        <h2 class="card-title text-center big">Despre Noi</h2>
+        <div class="card text-bg-dark shadow despre-card col-12 col-md-10 col-lg-7 mx-auto">
+            <img src="./galerie/noi.jpg" class="card-img" alt="Despre noi - imagine cu patronii">
+            <div class="card-body d-flex flex-column text-center">
+
+                <p class="card-text">
+                    LaSpuma este un bar fondat de către cei trei frați Maria, Mircea și Miruna, în anul 2026.
+                </p>
+                <p class="card-text">
+                    Totul a pornit de la dorința de a avea un local în Cluj-Napoca unde prețurile sunt
+                    accesibile și unde lumea poate să vină să se simtă ca și acasă!
+                </p>
+                <p class="card-text despre mt-auto mb-0">
+                    Sunt încă la început de drum, dar abia așteaptă să vadă cum va evolua localul
+                    și comunitatea de LaSpuma!
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="reviews" class="bg-light review">
+        <div class="container py-5">
+            <h2 class="text-center mb-5">Ce zic clienții noștri</h2>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="testimonial-card p-4">
+                            <div class="testimonial-content p-4">
+                                <div class="d-flex justify-content-between mb-4">
+                                    <div class="d-flex align-items-center">
+                                        <img src="./reviews/rev1_450x450.jpg" alt="Client 1"
+                                            class="testimonial-image me-3">
+                                        <div>
+                                            <h5 class="mb-0">Tudor</h5>
+                                        </div>
+                                    </div>
+                                    <i class="bi bi-quote quote-icon"></i>
+                                </div>
+                                <p class="mb-0 text-center">Prima dată când vin în acest local, foarte mulțumit de
+                                    servicile lor calitative!</p>
+                                <p class="mb-0 text-center">Cu siguranță voi mai reveni!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card p-4">
+                            <div class="testimonial-content p-4">
+                                <div class="d-flex justify-content-between mb-4">
+                                    <div class="d-flex align-items-center">
+                                        <img src="./reviews/rev2_450x450.jpg" alt="Client 2"
+                                            class="testimonial-image me-3">
+                                        <div>
+                                            <h5 class="mb-0">Anastasia</h5>
+                                        </div>
+                                    </div>
+                                    <i class="bi bi-quote quote-icon"></i>
+                                </div>
+                                <p class="mb-0 text-center">Mi-a plăcut foarte mult!</p>
+                                <p class="mb-0 text-center">Atenția la detalii este deosebită,
+                                    abia aștept să mă întorc!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card p-4">
+                            <div class="testimonial-content p-4">
+                                <div class="d-flex justify-content-between mb-4">
+                                    <div class="d-flex align-items-center">
+                                        <img src="./reviews/rev3_450x450.jpg" alt="Client 3"
+                                            class="testimonial-image me-3">
+                                        <div>
+                                            <h5 class="mb-0">Ana</h5>
+                                        </div>
+                                    </div>
+                                    <i class="bi bi-quote quote-icon"></i>
+                                </div>
+                                <p class="mb-0 text-center">Nu m-am simțit așa de bine de 20 de ani!</p>
+                                <p class="mb-0 text-center">Localul acesta m-a făcut să mă simt din nou tânără,
+                                    abia aștept să revin cu prietenele mele și să completăm integrame, cu un pahar de
+                                    Spritz!
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="testimonial-card p-4">
+                            <div class="testimonial-content p-4">
+                                <div class="d-flex justify-content-between mb-4">
+                                    <div class="d-flex align-items-center">
+                                        <img src="./reviews/rev4_450x450.jpg" alt="Client 4"
+                                            class="testimonial-image me-3">
+                                        <div>
+                                            <h5 class="mb-0">Mr. Paws</h5>
+                                        </div>
+                                    </div>
+                                    <i class="bi bi-quote quote-icon"></i>
+                                </div>
+                                <p class="mb-0 text-center">Ham ham ham! Ham ham!</p>
+                                <p class="mb-0 text-center">(Traducere: foarte frumos, voi veni cu gașca, am auzit că
+                                    vor pune pup cups în curând!)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <section id="contact" class="mt-5 py-5 text-white contact shadow">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1298.017592571802!2d23.591041346181328!3d46.76867707020421!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47490c2800055d89%3A0x8287c04ab13bee10!2sStr.%20Napoca%201%2C%20400347%20Cluj-Napoca!5e0!3m2!1sen!2sro!4v1797903399617!5m2!1sen!2sro"
+                        class="w-100" height="400" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="col-12 col-md-6 d-flex align-items-center">
+                    <div class="contact-text">
+                        <h2 class="big">Contact</h2>
+                        <h3 class="contact">Ne găsiți pe Napoca nr. 1!</h3>
+                        <p>Telefon: 0712345678</p>
+                        <p>Email: ceitreifrati@laspuma.com</p>
+                        <h3 class="contact">Orar</h3>
+                        <p>Luni – Miercuri : 08:00 – 23:00</p>
+                        <p>Joi – Sâmbătă : 08:00 – 00:00</p>
+                        <p>Duminică : 09:00 – 22:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-2 text-center">
+        <div class="navbar-nav">
+            <p class="mb-0">Copyright &copy; 2026 LaSpuma</p>
+
+            <ul class="nav justify-content-center" style="column-gap: 50px;">
+                <li class="nav-item">
+                    <a class="nav-link px-2" href="https://www.facebook.com/" target="_blank">
+                        <img src="./social/facebook.png" alt="iconita facebook" width="30" height="30">
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link px-2" href="https://www.instagram.com/" target="_blank">
+                        <img src="./social/instagram.png" alt="iconita instagram" width="30" height="30">
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link px-2" href="https://x.com/?lang=ro" target="_blank">
+                        <img src="./social/twitter.png" alt="iconita twitter" width="30" height="30">
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
